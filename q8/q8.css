@@ -1,0 +1,42 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+
+.banner {
+    width: 100%;
+    height: 1000px;
+    background-image: url("https://images.pexels.com/photos/32659118/pexels-photo-32659118.jpeg?cs=srgb&dl=pexels-vinnyanugraha-32659118.jpg&fm=jpg");
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+
+.content {
+    position: absolute;
+    top: 150px;
+    left: 100px;
+
+    width: 400px;
+    padding: 20px;
+
+    background-color: rgba(0, 0, 0, 0.6);
+    color: white;
+}
+
+
+.fixed-box {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    padding: 15px 25px;
+    background-color: orange;
+    color: white;
+    border-radius: 5px;
+}

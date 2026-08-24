@@ -1,0 +1,147 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+}
+
+
+
+
+.profile {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+
+    padding: 40px;
+    background-color: white;
+}
+
+.profile img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+}
+
+.profile h1 {
+    font-family: Georgia, serif;
+    font-size: 40px;
+    font-weight: bold;
+    text-transform: uppercase;
+    text-shadow: 2px 2px 3px gray;
+}
+
+.profile h2 {
+    font-family: Verdana, sans-serif;
+    font-size: 22px;
+    font-style: italic;
+    font-weight: normal;
+    text-decoration: underline;
+}
+
+.profile p {
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+
+
+
+.skills {
+    padding: 40px;
+    text-align: center;
+}
+
+.skills h1 {
+    font-family: "Courier New", monospace;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+}
+
+.skill-list {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.skill-list span {
+    padding: 10px 20px;
+    background-color: lightblue;
+
+    font-size: 18px;
+    font-weight: bold;
+    text-transform: capitalize;
+}
+
+
+
+
+.projects {
+    padding: 40px;
+}
+
+.projects > h1 {
+    text-align: center;
+    font-family: Georgia, serif;
+    font-size: 35px;
+    text-decoration: underline;
+}
+
+
+
+
+.project-cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.project-card {
+    width: 300px;
+    padding: 20px;
+
+    background-color: white;
+    border: 2px solid gray;
+    border-radius: 10px;
+}
+
+.project-card h2 {
+    font-family: Verdana, sans-serif;
+    font-size: 22px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.project-card p {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    font-style: italic;
+    line-height: 1.5;
+}
+
+
+
+
+@media (max-width: 700px) {
+
+    .profile {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .skill-list {
+        flex-wrap: wrap;
+    }
+
+    .project-cards {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .project-card {
+        width: 90%;
+    }
+}

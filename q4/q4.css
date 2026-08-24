@@ -1,0 +1,44 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+.card {
+    width: 300px;
+    margin: auto;
+    padding: 20px;
+    text-align: center;
+    border: 2px solid black;
+}
+
+.card img {
+    width: 150px;
+    border-radius: 50%;
+}
+
+
+.card h1 {
+    font-family: Georgia, serif;
+    font-size: 30px;
+    font-weight: bold;
+    text-transform: uppercase;
+    text-shadow: 2px 2px 3px gray;
+}
+
+
+.card h2 {
+    font-family: Verdana, sans-serif;
+    font-size: 20px;
+    font-style: italic;
+    font-weight: normal;
+    text-transform: capitalize;
+    text-decoration: underline;
+}
+
+
+.card p {
+    font-family: "Courier New", monospace;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: lighter;
+    text-decoration: none;
+}

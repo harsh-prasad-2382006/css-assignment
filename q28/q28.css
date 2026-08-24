@@ -1,0 +1,132 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(90deg, #00c6ff, #4facfe, #00f2fe, #8e9eab);
+    background-size: 400% 400%;
+    animation: bg 6s ease infinite;
+}
+
+@keyframes bg {
+    0%, 100% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+}
+
+.container {
+    width: 400px;
+    padding: 35px;
+    margin: 20px;
+    background-color: rgba(255, 255, 255, 0.85);
+    border: 3px solid white;
+    border-radius: 20px;
+    box-shadow: 5px 10px 30px black;
+    transition: 0.6s ease;
+}
+
+.container:hover {
+    transform: scale(1.03) translateY(-8px) skew(1deg);
+    box-shadow: 8px 18px 35px black;
+}
+
+h1 {
+    margin: 0;
+    text-align: center;
+    font-size: 32px;
+    text-transform: uppercase;
+}
+
+.subtitle {
+    text-align: center;
+    color: #555;
+    font-style: italic;
+}
+
+.form-group {
+    padding: 12px;
+    margin-top: 12px;
+    border-radius: 10px;
+    transition: 0.5s ease;
+}
+
+.form-group:nth-child(odd) {
+    background-color: rgba(0, 198, 255, 0.15);
+}
+
+.form-group:nth-child(even) {
+    background-color: rgba(79, 172, 254, 0.15);
+}
+
+.form-group:hover {
+    transform: translateX(5px);
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    transition: 0.5s ease;
+}
+
+label::before {
+    content: "😭";
+    color: blue;
+    font-size: 18px;
+}
+
+label:hover {
+    color: blue;
+    transform: translateX(5px) scale(1.05);
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid gray;
+    border-radius: 8px;
+    font-size: 16px;
+    background-color: white;
+    transition: 0.5s ease;
+}
+
+input:hover {
+    background-color: lightyellow;
+    transform: scale(1.02);
+}
+
+input:focus {
+    outline: none;
+    border-color: blue;
+    background-color: lightcyan;
+    transform: translateX(5px) skew(1deg);
+}
+
+button {
+    width: 100%;
+    padding: 13px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 8px;
+    background-color: blue;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.5s ease;
+}
+
+button:hover {
+    background-color: darkblue;
+    transform: scale(1.05) translateY(-4px) skew(-1deg);
+}

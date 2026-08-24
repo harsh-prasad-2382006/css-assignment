@@ -1,0 +1,47 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+}
+
+.container {
+    width: 70%;
+    margin: auto;
+    padding: 20px;
+    outline: 4px solid black;
+}
+
+h1 {
+    text-align: center;
+}
+
+.announcement {
+    padding: 20px;
+}
+
+
+.notice {
+    background-color: lightblue;
+    border: 3px solid blue;
+    margin: 20px;
+    color: darkblue;
+    font-style: italic;
+}
+
+
+.event {
+    background-color: lightgreen;
+    border: 4px dashed green;
+    margin: 30px;
+    color: darkgreen;
+    font-weight: bold;
+    text-align: center;
+}
+
+
+.holiday {
+    background-color: lightcoral;
+    border: 5px dotted darkred;
+    margin: 40px;
+    color: darkred;
+    text-decoration: underline;
+}

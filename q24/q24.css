@@ -1,0 +1,228 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background-color: #222;
+    color: white;
+}
+
+.links {
+    display: flex;
+    gap: 25px;
+}
+
+.links a {
+    color: white;
+    text-decoration: none;
+
+    font-weight: bold;
+}
+
+
+
+
+.hero {
+    width: 100%;
+    height: 500px;
+
+    background-image: url("https://picsum.photos/1600/800?random=50");
+    background-size: cover;
+    background-position: center;
+
+    position: relative;
+}
+
+
+
+
+.hero-content {
+    position: absolute;
+    top: 10%;
+    left: 10%;
+    
+    width: 450px;
+    padding: 30px;
+    background-color: rgba(0, 0, 0, 0.6);
+    color: white;
+
+    border-left: 5px solid orange;
+}
+
+
+
+
+.hero-content h1 {
+    font-family: Georgia, serif;
+    font-size: 45px;
+    font-weight: bold;
+    text-transform: uppercase;
+    text-shadow: 2px 2px 4px black;
+}
+
+.hero-content p {
+    font-size: 18px;
+    font-style: italic;
+    line-height: 1.6;
+}
+
+
+
+
+button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+
+    background-color: orange;
+    color: white;
+
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+
+
+
+.about {
+    padding: 50px;
+    text-align: center;
+    background-color: #f2f2f2;
+}
+
+.about h1 {
+    font-family: Georgia, serif;
+    text-transform: uppercase;
+}
+
+.about p {
+    max-width: 700px;
+    margin: auto;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+
+.services {
+    padding: 50px;
+}
+
+.services > h1 {
+    text-align: center;
+    font-family: Georgia, serif;
+    text-transform: uppercase;
+}
+
+
+
+.service-cards {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+
+    gap: 25px;
+}
+
+
+
+.card {
+    width: 300px;
+    padding: 25px;
+    margin: 10px;
+    background-color: #f2f2f2;
+    border: 2px solid gray;
+    border-radius: 10px;
+
+    text-align: center;
+
+    box-shadow: 3px 3px 8px gray;
+}
+
+.card h2 {
+    font-size: 24px;
+    font-weight: bold;
+
+    text-transform: capitalize;
+}
+
+.card p {
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+
+@media (max-width: 800px) {
+
+    .service-cards {
+        flex-wrap: wrap;
+    }
+
+    .card {
+        width: 40%;
+    }
+
+    .hero-content {
+        left: 5%;
+        width: 70%;
+    }
+}
+
+
+
+@media (max-width: 500px) {
+
+    nav {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .links {
+        margin-top: 15px;
+        gap: 12px;
+    }
+
+    .hero {
+        height: 400px;
+        background-image: url("https://picsum.photos/800/1200?random=51");
+    }
+
+    .hero-content {
+        width: 90%;
+        left: 5%;
+
+        padding: 20px;
+        text-align: center;
+    }
+
+    .hero-content h1 {
+        font-size: 30px;
+    }
+
+    .about {
+        padding: 30px 20px;
+    }
+
+    .services {
+        padding: 30px 20px;
+    }
+
+    .service-cards {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card {
+        width: 90%;
+    }
+}

@@ -1,0 +1,86 @@
+* {
+    box-sizing: border-box;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+
+nav {
+    position: sticky;
+    top: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background-color: black;
+    color: white;
+}
+
+.links {
+    display: flex;
+    gap: 20px;
+}
+
+.links a {
+    color: white;
+    text-decoration: none;
+}
+
+
+.section {
+    height:100vh;
+    padding-top: 90px;
+}
+
+.home {
+    background-color: lightblue;
+    color: darkblue;
+}
+
+.home h1 {
+    font-size: 40px;
+    text-transform: uppercase;
+}
+
+.about {
+    background-color: lightgreen;
+    color: darkgreen;
+}
+
+.about h1 {
+    font-style: italic;
+}
+
+.courses {
+    background-color: lightyellow;
+    color: brown;
+}
+
+.courses h1 {
+    text-decoration: underline;
+}
+
+.gallery {
+    background-color: lightpink;
+    color: darkred;
+}
+
+.gallery h1 {
+    text-shadow: 2px 2px 3px gray;
+}
+
+.contact {
+    background-color: lightgray;
+    color: black;
+}
+
+.contact h1 {
+    font-family: Georgia, serif;
+    font-weight: bold;
+}

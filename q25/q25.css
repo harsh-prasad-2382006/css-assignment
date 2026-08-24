@@ -1,0 +1,271 @@
+* {
+    box-sizing: border-box;
+}
+html{
+    scroll-behavior: smooth;
+}
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    color: black;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background-color: #222;
+    color: white;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.links {
+    display: flex;
+    gap: 25px;
+}
+
+.links a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.hero {
+    width: 100%;
+    height: 100vh;
+    background-image: url("https://picsum.photos/1600/800?random=100");
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    
+}
+
+.hero-content {
+    position: absolute;
+    top: 50%;
+    left: 10%;
+    transform: translateY(-50%);
+    width: 450px;
+    padding: 30px;
+    background-color: rgba(0, 0, 0, 0.6);
+    color: white;
+    border-left: 5px solid orange;
+}
+
+.hero-content h1 {
+    font-family: Georgia, serif;
+    font-size: 45px;
+    font-weight: bold;
+    text-transform: uppercase;
+    text-shadow: 2px 2px 4px black;
+}
+
+.hero-content p {
+    font-size: 18px;
+    font-style: italic;
+    line-height: 1.6;
+}
+
+button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    background-color: orange;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.about {
+    padding: 50px;
+    text-align: center;
+    background-color: white;
+    height: 50vh;
+}
+
+.about h1 {
+    padding-top:100px;
+    font-family: Georgia, serif;
+    text-transform: uppercase;
+}
+
+.about p {
+    max-width: 700px;
+    margin: auto;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.places {
+    padding: 50px;
+}
+
+.places h1 {
+    padding-top:100px;
+    text-align: center;
+    font-family: Georgia, serif;
+    font-size: 35px;
+    text-transform: uppercase;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 25px;
+}
+
+.card {
+    width: 300px;
+    padding: 15px;
+    background-color: white;
+    border: 2px solid gray;
+    border-radius: 10px;
+    box-shadow: 3px 3px 10px gray;
+    text-align: center;
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.card h2 {
+    font-size: 22px;
+    text-transform: capitalize;
+}
+
+.card p {
+    font-size: 16px;
+    font-style: italic;
+    line-height: 1.5;
+}
+
+.contact {
+    padding: 50px;
+    text-align: center;
+    background-color: #333;
+    color: white;
+}
+
+.contact h1 {
+    font-family: Georgia, serif;
+    text-transform: uppercase;
+}
+
+.contact p {
+    font-size: 18px;
+}
+
+.help-btn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: orange;
+}
+
+@media (max-width: 800px) {
+    .cards {
+        flex-wrap: wrap;
+    }
+
+    .card {
+        width: 40%;
+    }
+
+    .hero-content {
+        width: 70%;
+        left: 5%;
+    }
+}
+
+@media (max-width: 500px) {
+    body {
+        background-color: #dceeff;
+    }
+
+    nav {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .links {
+        margin-top: 15px;
+        gap: 12px;
+    }
+
+    .hero {
+        height: 400px;
+        background-image: url("https://picsum.photos/800/1200?random=104");
+    }
+
+    .hero-content {
+        width: 90%;
+        left: 5%;
+        padding: 20px;
+        text-align: center;
+    }
+
+    .hero-content h1 {
+        font-size: 30px;
+    }
+
+    .about,
+    .places,
+    .contact {
+        padding: 30px 20px;
+    }
+
+    .cards {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card {
+        width: 90%;
+    }
+}
+
+@media (orientation: portrait) {
+    .hero-content {
+        text-align: center;
+    }
+}
+
+@media (orientation: landscape) {
+    .hero-content {
+        text-align: left;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    body {
+        background-color: #1a1a1a;
+        color: white;
+    }
+
+    .about {
+        background-color: #252525;
+    }
+
+    .places {
+        background-color: #1a1a1a;
+    }
+
+    .card {
+        background-color: #333;
+        border-color: #666;
+        color: white;
+    }
+
+    nav {
+        background-color: black;
+    }
+}
